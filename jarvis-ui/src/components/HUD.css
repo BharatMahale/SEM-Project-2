@@ -1,0 +1,72 @@
+.hud-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* LEFT PANEL */
+.hud-left {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 10px;
+
+  color: orange;
+  font-size: 12px;
+
+  border: 1px solid rgba(255,150,0,0.3);
+  box-shadow: 0 0 15px rgba(255,150,0,0.2);
+}
+
+.hud-left h4 {
+  margin-bottom: 10px;
+}
+
+.hud-left div {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+}
+
+/* RIGHT PANEL */
+.hud-right {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 10px;
+
+  color: orange;
+
+  border: 1px solid rgba(255,150,0,0.3);
+  box-shadow: 0 0 15px rgba(255,150,0,0.2);
+}
+
+.hud-right .temp {
+  font-size: 22px;
+  margin-top: 10px;
+}
+
+/* PROCESSING TEXT */
+.hud-processing {
+  position: absolute;
+  bottom: 15px;
+  left: 20px;
+
+  color: orange;
+  font-size: 14px;
+
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.2; }
+  100% { opacity: 1; }
+}

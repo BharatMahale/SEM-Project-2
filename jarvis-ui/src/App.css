@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at center, #050510, #000);
+  font-family: 'Orbitron', sans-serif;
+  color: cyan;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT CHAT */
+.chat-panel {
+  width: 30%;
+  padding: 20px;
+  border-right: 1px solid rgba(0,255,255,0.2);
+  overflow-y: auto;
+}
+
+.message {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.message.user {
+  background: rgba(0,255,255,0.1);
+  text-align: right;
+}
+
+.message.jarvis {
+  background: rgba(0,150,255,0.1);
+}
+
+/* CENTER CORE */
+.core-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* RIGHT PANEL */
+.control-panel {
+  width: 25%;
+  padding: 20px;
+  border-left: 1px solid rgba(0,255,255,0.2);
+}
+
+/* THINKING TEXT */
+.thinking {
+  color: orange;
+  margin-top: 10px;
+}
+
+/* CORE ANIMATION */
+.core-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  position: relative;
+}
+
+.core-circle::before,
+.core-circle::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid cyan;
+  animation: rotate 6s linear infinite;
+}
+
+.core-circle::after {
+  border-color: orange;
+  animation-direction: reverse;
+  animation-duration: 3s;
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
